@@ -1,0 +1,13 @@
+{
+  "name": "NOETICA",
+  "short_name": "NOETICA",
+  "description": "Mind creatures on Ink. Mint parents, breed workers, merge minds, earn from fees.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#12032a",
+  "theme_color": "#12032a",
+  "icons": [
+    { "src": "/img/favicon-v3.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/logo-v3.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
