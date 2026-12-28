@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOETICA · Mind creatures on Ink</title>
+<meta name="description" content="Mint parent minds, pair two parents, raise worker Noets, merge minds, rent pairing rights, vote each epoch, earn from fees on Ink. Mint coming soon, waitlist open.">
+<link rel="canonical" href="https://noetica.ink/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NOETICA">
+<meta property="og:title" content="NOETICA · Mind creatures on Ink">
+<meta property="og:description" content="Mint parent minds, pair two parents, raise worker Noets, merge minds, rent pairing rights, vote each epoch, earn from fees on Ink. Mint coming soon, waitlist open.">
+<meta property="og:url" content="https://noetica.ink/">
+<meta property="og:image" content="https://noetica.ink/img/og-v1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NOETICA · Mind creatures on Ink">
+<meta name="twitter:description" content="Mint parent minds, pair two parents, raise worker Noets, merge minds, rent pairing rights, vote each epoch, earn from fees on Ink. Mint coming soon, waitlist open.">
+<meta name="twitter:image" content="https://noetica.ink/img/og-v1.png">
+<meta name="theme-color" content="#12032a">
+<link rel="icon" type="image/png" href="/img/favicon-v1.png?v=1-20261228">
+<link rel="apple-touch-icon" href="/img/favicon-v1.png?v=1-20261228">
+<link rel="manifest" href="/manifest-v1.webmanifest?v=1-20261228">
+<link rel="preload" href="/fonts/Unbounded-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/SpaceGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style-v1.css?v=1-20261228">
+</head>
+<body>
+<canvas id="synapse-bg" aria-hidden="true"></canvas>
+<header class="nav">
+  <a class="brand" href="/"><img src="/img/logo-v1.png?v=1-20261228" width="40" height="40" alt="NOETICA Mind Eye logo">NOETICA</a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="/#mechanics">Mechanics</a><a href="/#lab">Gene Lab</a><a href="/economy">Economy</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a>
+  </nav>
+  <a class="btn btn-lime nav-cta" href="/#waitlist">Join waitlist</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+  <a href="/#mechanics">Mechanics</a><a href="/#lab">Gene Lab</a><a href="/economy">Economy</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a>
+  <a href="/#waitlist">Join waitlist</a>
+  <span class="mm-note">Mint coming soon · Waitlist open</span>
+</nav>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Mind creatures · Ink</p>
+      <h1>Minds<br>that<br><span class="grad">work.</span></h1>
+      <p class="lead">NOETICA grows living mind creatures on <a href="https://x.com/inkonchain" target="_blank" rel="noopener">@inkonchain</a>. Mint a parent mind, pair two parents, raise a small worker Noet, merge Noets into stronger minds, rent pairing rights, vote each epoch, earn a share of protocol fees. Every Noet works.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-lime" href="#waitlist">Join waitlist</a>
+        <a class="btn btn-ghost" href="#lab">Open Gene Lab</a>
+      </div>
+      <div class="hero-chips">
+        <span class="chip"><span class="dot mag"></span>Mint coming soon</span>
+        <span class="chip"><span class="dot"></span>Waitlist open</span>
+        <span class="chip">Built on Ink</span>
+      </div>
+    </div>
+    <div>
+<div class="eye-stage" id="eye-stage">
+  <div class="eye-halo" aria-hidden="true"></div>
+  <svg viewBox="0 0 600 600" role="img" aria-label="NOETICA Mind Eye, a living eye with glowing synapse nodes">
+    <defs>
+      <radialGradient id="sclera" cx="50%" cy="42%" r="72%">
+        <stop offset="0%" stop-color="#ffffff"/><stop offset="58%" stop-color="#e9e2ff"/><stop offset="100%" stop-color="#b9a3e8"/>
+      </radialGradient>
+      <radialGradient id="irisg" cx="42%" cy="38%" r="78%">
+        <stop offset="0%" stop-color="#ff8ae6"/><stop offset="45%" stop-color="#c22bd6"/><stop offset="100%" stop-color="#4c0a7e"/>
+      </radialGradient>
+      <clipPath id="eyeclip"><path d="M28 300 Q300 108 572 300 Q300 492 28 300 Z"/></clipPath>
+    </defs>
+    <g stroke-linecap="round">
+      <path d="M172 196 L140 104 L188 182 Z" fill="#a8f750"/><circle cx="138" cy="96" r="13" fill="#a8f750"/><circle cx="138" cy="96" r="5" fill="#ffffff"/>
+      <path d="M240 178 L230 70 L262 170 Z" fill="#ffb7e6"/>
+      <path d="M298 172 L300 52 L324 172 Z" fill="#a8f750"/><circle cx="300" cy="44" r="13" fill="#a8f750"/><circle cx="300" cy="44" r="5" fill="#ffffff"/>
+      <path d="M360 178 L370 70 L338 170 Z" fill="#ffb7e6"/>
+      <path d="M428 196 L460 104 L412 182 Z" fill="#a8f750"/><circle cx="462" cy="96" r="13" fill="#a8f750"/><circle cx="462" cy="96" r="5" fill="#ffffff"/>
+    </g>
+    <g id="eye-group">
+      <path d="M28 300 Q300 108 572 300 Q300 492 28 300 Z" fill="url(#sclera)"/>
+      <g clip-path="url(#eyeclip)">
+        <g id="iris-group">
+          <circle cx="300" cy="300" r="126" fill="url(#irisg)"/>
+          <circle cx="300" cy="300" r="104" fill="none" stroke="rgba(255,220,250,.55)" stroke-width="2"/>
+          <circle cx="300" cy="300" r="80" fill="none" stroke="rgba(255,220,250,.4)" stroke-width="2"/>
+          <g stroke="rgba(255,235,255,.75)" stroke-width="2.4">
+            <line x1="300" y1="300" x2="300" y2="206"/><line x1="300" y1="300" x2="367" y2="234"/>
+            <line x1="300" y1="300" x2="394" y2="300"/><line x1="300" y1="300" x2="367" y2="367"/>
+            <line x1="300" y1="300" x2="300" y2="394"/><line x1="300" y1="300" x2="234" y2="367"/>
+            <line x1="300" y1="300" x2="206" y2="300"/><line x1="300" y1="300" x2="234" y2="234"/>
+          </g>
+          <g>
+            <circle cx="300" cy="206" r="13" fill="#a8f750"/><circle cx="300" cy="206" r="5" fill="#ffffff"/><circle cx="367" cy="234" r="13" fill="#35e0ff"/><circle cx="367" cy="234" r="5" fill="#ffffff"/>
+            <circle cx="394" cy="300" r="13" fill="#a8f750"/><circle cx="394" cy="300" r="5" fill="#ffffff"/><circle cx="367" cy="367" r="13" fill="#ffb7e6"/><circle cx="367" cy="367" r="5" fill="#ffffff"/>
+            <circle cx="300" cy="394" r="13" fill="#35e0ff"/><circle cx="300" cy="394" r="5" fill="#ffffff"/><circle cx="234" cy="367" r="13" fill="#ffb7e6"/><circle cx="234" cy="367" r="5" fill="#ffffff"/>
+            <circle cx="206" cy="300" r="13" fill="#a8f750"/><circle cx="206" cy="300" r="5" fill="#ffffff"/><circle cx="234" cy="234" r="13" fill="#35e0ff"/><circle cx="234" cy="234" r="5" fill="#ffffff"/>
+          </g>
+          <circle cx="300" cy="300" r="66" fill="rgba(168,247,80,.28)"/><circle cx="300" cy="300" r="54" fill="#12041f"/>
+          <circle cx="300" cy="300" r="26" fill="#a8f750"/><circle cx="300" cy="300" r="13" fill="#e9ffc4"/>
+          <circle cx="284" cy="282" r="9" fill="#ffffff" opacity=".95"/>
+          <circle cx="322" cy="326" r="5" fill="#ffffff" opacity=".55"/>
+        </g>
+      </g>
+      <path d="M28 300 Q300 108 572 300" fill="none" stroke="#ff4fd8" stroke-width="7" stroke-linecap="round"/>
+      <path d="M28 300 Q300 492 572 300" fill="none" stroke="#8b3dff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+    </g>
+  </svg>
+</div>
+<p class="eye-caption">Mind Eye watches your cursor</p>
+</div>
+  </div>
+  <div class="cover-band">
+    <img src="/img/cover-v1.jpg?v=1-20261228" width="1500" height="500" alt="Mind Eye above a colony of parent minds and small Noet workers in a violet synapse chamber">
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Mint <b>parents</b></span><span>✦</span><span>Breed <b>workers</b></span><span>✦</span><span>Merge <b>minds</b></span><span>✦</span><span>Rent <b>pairing</b></span><span>✦</span><span>Vote <b>epochs</b></span><span>✦</span><span>Earn from <b>fees</b></span><span>✦</span>
+    <span>Mint <b>parents</b></span><span>✦</span><span>Breed <b>workers</b></span><span>✦</span><span>Merge <b>minds</b></span><span>✦</span><span>Rent <b>pairing</b></span><span>✦</span><span>Vote <b>epochs</b></span><span>✦</span><span>Earn from <b>fees</b></span><span>✦</span>
+  </div>
+</div>
+
+<section id="loop">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Living loop</p>
+      <h2>One colony, <span class="grad">five moves</span></h2>
+      <p class="lead">Parents hold genes. Pairing births workers. Workers earn from real fee flow. Merging raises power. Voting steers each epoch. Nothing sits idle inside a wallet.</p>
+    </div>
+    <div class="loop reveal">
+      <div class="loop-step"><div class="k">Move 01</div><h3>Mint parents</h3><p>Genesis parent minds carry six gene slots: cortex, synapse, memory, aura, instinct, voice.</p></div>
+      <div class="loop-step"><div class="k">Move 02</div><h3>Pair and breed</h3><p>Two parents pair, pay a pairing fee in ETH, birth one child Noet with inherited genes plus mutation chance.</p></div>
+      <div class="loop-step"><div class="k">Move 03</div><h3>Noets work</h3><p>Each Noet works automatically every epoch. Power score sets reward share from fee revenue.</p></div>
+      <div class="loop-step"><div class="k">Move 04</div><h3>Merge and rent</h3><p>Merge two Noets into one higher-level mind, or rent pairing rights from a parent owner.</p></div>
+      <div class="loop-step"><div class="k">Move 05</div><h3>Vote and earn</h3><p>Holders vote epoch parameters. Fees route through a transparent revenue router.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="mechanics">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Mechanics</p>
+      <h2>Genes decide <span class="grad">role and power</span></h2>
+      <p class="lead">Design below is final in shape, open in numbers. Supply, prices, fees, epoch length stay TBA until contracts ship. No figure here is a promise.</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card reveal"><span class="node-dot "></span>
+      <div class="num">01</div><h3>Parent minds</h3><p>Genesis NFTs with full gene sets and pairing charges. Parents anchor a bloodline: every child inherits memory fragments from both parents, so lineage stays visible onchain forever.</p>
+      <div class="tag"><span class="chip">Mint coming soon</span></div></article>
+      <article class="card reveal"><span class="node-dot m"></span>
+      <div class="num">02</div><h3>Pairing and birth</h3><p>Pair any two parents, including one rented parent. Child genes roll from both parents slot by slot, with a small mutation chance driven by instinct genes. Cooldown plus limited charges keep supply honest.</p>
+      <div class="tag"><span class="chip">Fee in ETH · amount TBA</span></div></article>
+      <article class="card reveal"><span class="node-dot c"></span>
+      <div class="num">03</div><h3>Worker Noets</h3><p>Children are small worker minds, not display pieces. Cortex gene sets a job: Scout, Weaver, Keeper, Oracle, Builder, Herald. Each job shapes how power converts into epoch rewards.</p>
+      <div class="tag"><span class="chip">Auto-work each epoch</span></div></article>
+      <article class="card reveal"><span class="node-dot p"></span>
+      <div class="num">04</div><h3>Merge minds</h3><p>Merge two Noets into one mind one level higher. Stronger gene wins each slot, memories union, synapse ring grows. Merged minds carry a power multiplier, so depth beats raw count.</p>
+      <div class="tag"><span class="chip">Level cap TBA</span></div></article>
+      <article class="card reveal"><span class="node-dot "></span>
+      <div class="num">05</div><h3>Pairing rental</h3><p>Parent owners list pairing rights for rent, non-custodial and time-boxed. Renter pairs a rented parent with an owned parent and keeps a child. Rent splits between owner and revenue router.</p>
+      <div class="tag"><span class="chip">Design stage</span></div></article>
+      <article class="card reveal"><span class="node-dot m"></span>
+      <div class="num">06</div><h3>Epoch voting</h3><p>Every epoch, holders vote inside safe bounds: pairing fee band, router split, mutation rate. Voice gene plus merge level set vote weight. Results apply next epoch, fully onchain.</p>
+      <div class="tag"><span class="chip">Bounds TBA</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="creatures">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Creatures</p>
+      <h2>Parents think. <span class="grad">Noets work.</span></h2>
+      <p class="lead">One eye, one mind, one job. Horns signal instinct, antennae signal voice, body spots signal memory depth, synapse ring signals merge level.</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="creature-card reveal">
+        <div class="stage" data-creature="parent"></div>
+        <h3>Parent mind</h3>
+        <p>Genesis breeder. Full gene set, pairing charges, bloodline root. Rarer cortex and aura genes raise rental demand.</p>
+      </article>
+      <article class="creature-card small reveal">
+        <div class="stage" data-creature="child"></div>
+        <h3>Child Noet</h3>
+        <p>Small worker born from two parents. Inherits genes plus memory imprint, starts working from birth epoch.</p>
+      </article>
+      <article class="creature-card reveal">
+        <div class="stage" data-creature="merged"></div>
+        <h3>Merged mind</h3>
+        <p>Two Noets fused into one higher-level mind. Union of memories, stronger genes, brighter synapse ring, heavier vote.</p>
+      </article>
+    </div>
+    <div class="table-scroll reveal" style="margin-top:22px">
+      <table class="gene-table">
+        <thead><tr><th>Gene slot</th><th>Variants</th><th>Effect</th></tr></thead>
+        <tbody>
+          <tr><td>Cortex</td><td>Scout · Weaver · Keeper · Oracle · Builder · Herald</td><td>Sets job role and base power</td></tr>
+          <tr><td>Synapse</td><td>Swift · Steady · Deep</td><td>Work speed and epoch output</td></tr>
+          <tr><td>Memory</td><td>Echo · Archive · Storm</td><td>Inheritance strength, memory imprint depth</td></tr>
+          <tr><td>Aura</td><td>Violet · Magenta · Lime · Cyan · Rose</td><td>Glow color, rarity signal, rental appeal</td></tr>
+          <tr><td>Instinct</td><td>Calm · Curious · Wild</td><td>Mutation chance during pairing</td></tr>
+          <tr><td>Voice</td><td>Whisper · Chorus · Thunder</td><td>Epoch vote weight</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="lab">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Gene Lab</p>
+      <h2>Preview a child <span class="grad">before mint</span></h2>
+      <p class="lead">Pick genes for two parents and run a pairing. Same picks always roll same child here, so results stay reproducible and shareable.</p>
+    </div>
+    <div class="lab reveal">
+      <span class="lab-badge">Simulator · No NFT minted</span>
+      <div class="lab-grid">
+        <div class="parent-box">
+      <h3><span class="pdot" style="background:#a8f750;box-shadow:0 0 12px #a8f750"></span>Parent A</h3>
+      <div class="field"><label for="pa-cortex">Cortex · role</label><select id="pa-cortex"><option value="Scout">Scout</option><option value="Weaver">Weaver</option><option value="Keeper">Keeper</option><option value="Oracle" selected>Oracle</option><option value="Builder">Builder</option><option value="Herald">Herald</option></select></div><div class="field"><label for="pa-synapse">Synapse · speed</label><select id="pa-synapse"><option value="Swift">Swift</option><option value="Steady">Steady</option><option value="Deep" selected>Deep</option></select></div><div class="field"><label for="pa-memory">Memory · inheritance</label><select id="pa-memory"><option value="Echo">Echo</option><option value="Archive" selected>Archive</option><option value="Storm">Storm</option></select></div><div class="field"><label for="pa-aura">Aura · glow</label><select id="pa-aura"><option value="Violet" selected>Violet</option><option value="Magenta">Magenta</option><option value="Lime">Lime</option><option value="Cyan">Cyan</option><option value="Rose">Rose</option></select></div><div class="field"><label for="pa-instinct">Instinct · mutation</label><select id="pa-instinct"><option value="Calm">Calm</option><option value="Curious" selected>Curious</option><option value="Wild">Wild</option></select></div><div class="field"><label for="pa-voice">Voice · vote weight</label><select id="pa-voice"><option value="Whisper">Whisper</option><option value="Chorus">Chorus</option><option value="Thunder" selected>Thunder</option></select></div>
+    </div>
+        <div class="parent-box">
+      <h3><span class="pdot" style="background:#ff4fd8;box-shadow:0 0 12px #ff4fd8"></span>Parent B</h3>
+      <div class="field"><label for="pb-cortex">Cortex · role</label><select id="pb-cortex"><option value="Scout" selected>Scout</option><option value="Weaver">Weaver</option><option value="Keeper">Keeper</option><option value="Oracle">Oracle</option><option value="Builder">Builder</option><option value="Herald">Herald</option></select></div><div class="field"><label for="pb-synapse">Synapse · speed</label><select id="pb-synapse"><option value="Swift" selected>Swift</option><option value="Steady">Steady</option><option value="Deep">Deep</option></select></div><div class="field"><label for="pb-memory">Memory · inheritance</label><select id="pb-memory"><option value="Echo" selected>Echo</option><option value="Archive">Archive</option><option value="Storm">Storm</option></select></div><div class="field"><label for="pb-aura">Aura · glow</label><select id="pb-aura"><option value="Violet">Violet</option><option value="Magenta" selected>Magenta</option><option value="Lime">Lime</option><option value="Cyan">Cyan</option><option value="Rose">Rose</option></select></div><div class="field"><label for="pb-instinct">Instinct · mutation</label><select id="pb-instinct"><option value="Calm">Calm</option><option value="Curious">Curious</option><option value="Wild" selected>Wild</option></select></div><div class="field"><label for="pb-voice">Voice · vote weight</label><select id="pb-voice"><option value="Whisper">Whisper</option><option value="Chorus" selected>Chorus</option><option value="Thunder">Thunder</option></select></div>
+    </div>
+        <div class="lab-result">
+          <div class="stage" id="lab-stage"></div>
+          <div id="lab-child-name">…</div>
+          <div id="lab-child-role">…</div>
+          <p id="lab-child-job" style="color:var(--muted);font-size:15px;margin-top:10px"></p>
+          <div class="power-bar"><div class="power-fill" id="lab-power-fill"></div></div>
+          <div class="power-meta"><span>Power score</span><span><b id="lab-power-num">0</b> / 999</span></div>
+          <div class="child-genes" id="lab-genes"></div>
+        </div>
+      </div>
+      <div class="lab-actions">
+        <button class="btn btn-lime" id="breed-btn" type="button">Pair parents</button>
+        <button class="btn btn-ghost" id="random-btn" type="button">Random parents</button>
+        <button class="btn btn-ghost" id="lab-share" type="button" data-share="Mind creatures on @inkonchain. Mint parents, breed workers, merge minds, earn from fees. Every Noet works.">Share result on X</button>
+      </div>
+      <p class="lab-note">Simulator only. Onchain pairing will roll genes from contract randomness at birth, so live children will differ from previews here. Power score here mirrors design weights in <a href="/docs">Docs</a>, still subject to change before launch.</p>
+    </div>
+  </div>
+</section>
+
+<section id="router">
+  <div class="wrap router">
+    <div class="reveal">
+      <p class="eyebrow">Revenue router</p>
+      <h2 style="font-size:clamp(30px,5.4vw,52px);margin:16px 0 14px">Fees flow <span class="grad">in public</span></h2>
+      <p class="lead">Mint fees, pairing fees, rental fees, merge fees all enter one router contract. Router pays worker rewards, parent holder share, treasury, reserve. Every split stays readable onchain, epoch by epoch.</p>
+      <p style="margin-top:20px"><a class="btn btn-ghost" href="/economy">Read economy design</a></p>
+    </div>
+    <div class="reveal">
+      <div class="split-bar" role="img" aria-label="Proposed router split: 60 percent worker rewards, 20 percent parent holders, 10 percent treasury, 10 percent reserve">
+        <div style="flex:60;background:var(--lime)">60%</div>
+        <div style="flex:20;background:var(--magenta)">20%</div>
+        <div style="flex:10;background:var(--cyan)">10%</div>
+        <div style="flex:10;background:var(--pink)">10%</div>
+      </div>
+      <ul class="split-legend">
+        <li><span class="sw" style="background:var(--lime)"></span><span><b>Worker rewards pool</b> · split by Noet power each epoch</span></li>
+        <li><span class="sw" style="background:var(--magenta)"></span><span><b>Parent holder pool</b> · share for genesis mind holders</span></li>
+        <li><span class="sw" style="background:var(--cyan)"></span><span><b>Treasury</b> · build, audits, colony events</span></li>
+        <li><span class="sw" style="background:var(--pink)"></span><span><b>Reserve</b> · smoothing across quiet epochs</span></li>
+      </ul>
+      <p style="color:var(--faint);font-size:14.5px;margin-top:16px">Split above is a design proposal, not final and not live. Epoch votes may adjust split inside published bounds after launch. Rewards depend on real fee flow and can be zero in quiet epochs. No returns promised.</p>
+    </div>
+  </div>
+</section>
+
+<section id="status">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Honest status</p>
+      <h2>What exists <span class="grad">right now</span></h2>
+      <p class="lead">NOETICA is in design and build stage. No contract, no mint, no token, no pool yet. Waitlist is real and open. Everything else stays labelled until live.</p>
+    </div>
+    <div class="table-scroll reveal">
+      <table class="gene-table">
+        <thead><tr><th>Item</th><th>Status</th><th>Note</th></tr></thead>
+        <tbody>
+          <tr><td>NFT contract</td><td>Not deployed</td><td>Address will publish here after deployment on Ink</td></tr>
+          <tr><td>Parent mint</td><td>Coming soon</td><td>Supply and price in ETH stay TBA</td></tr>
+          <tr><td>Pairing, merge, rental</td><td>Design stage</td><td>Mechanics described in whitepaper, numbers TBA</td></tr>
+          <tr><td>Token and pool</td><td>None yet</td><td>Swap page stays honest: Pool Soon</td></tr>
+          <tr><td>Gene Lab</td><td>Live simulator</td><td>Preview only, mints nothing</td></tr>
+          <tr><td>Waitlist</td><td>Open</td><td>Queue number returned on signup</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="waitlist">
+  <div class="wrap">
+    <div class="waitlist-box reveal">
+      <div class="wl-grid">
+        <div>
+          <p class="eyebrow">Waitlist</p>
+          <h2 style="font-size:clamp(30px,5vw,46px);margin:16px 0 14px">First minds <span class="grad">wake first</span></h2>
+          <p class="lead">Join with an Ink-ready EVM wallet. Queue number comes back instantly. Waitlist spot signals early access interest, nothing more: no allocation, price, or date is promised yet.</p>
+          <ul class="wl-points">
+            <li>Early notice before parent mint opens</li>
+            <li>Gene Lab previews plus design updates</li>
+            <li>One wallet, one queue spot</li>
+          </ul>
+        </div>
+        <form class="wl-form" id="waitlist-form" novalidate>
+          <div class="field">
+            <label for="wl-wallet">EVM wallet address</label>
+            <input type="text" id="wl-wallet" name="wallet" placeholder="0x…" autocomplete="off" spellcheck="false" required>
+          </div>
+          <div class="field">
+            <label for="wl-x">X handle</label>
+            <input type="text" id="wl-x" name="xHandle" placeholder="@yourhandle" autocomplete="off" spellcheck="false" required>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="wl-website">Website</label>
+            <input type="text" id="wl-website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn btn-lime" id="wl-submit" type="submit" style="width:100%;justify-content:center">Join waitlist</button>
+          <div class="form-msg" id="wl-msg" role="status" aria-live="polite"></div>
+          <p style="color:var(--faint);font-size:14px;margin-top:14px">Wallet plus handle only. No signature, no payment, no seed phrase ever. See <a href="/privacy">Privacy Policy</a>.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2>Straight <span class="grad">answers</span></h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>Is mint open?</summary><p>No. Parent mint is coming soon. Contract is not deployed yet, supply and price stay TBA. Waitlist is open now, and queue number returns on signup.</p></details>
+      <details><summary>How does a Noet earn?</summary><p>Each epoch, fees from mint, pairing, rental, and merge enter a revenue router. Worker pool splits across Noets by power score: cortex role, synapse speed, memory depth, merge level. Quiet epochs can pay little or zero. No returns are promised.</p></details>
+      <details><summary>What makes NOETICA different?</summary><p>Children inherit memory, not just traits. A Noet carries imprint fragments from both parents, merge unions two memory sets into one mind, voice genes turn holders into epoch voters. Colony history compounds inside creatures themselves.</p></details>
+      <details><summary>Can pairing rights be rented?</summary><p>Yes, by design. Parent owners list pairing rights non-custodially for a set window. Renter pairs a rented parent with an owned parent and keeps a child. Rent splits between owner and router.</p></details>
+      <details><summary>Is there a token?</summary><p>Not yet. No token contract, no pool, no ticker announcement. Rewards design runs on ETH fee flow first. Swap page will stay Pool Soon until a real pool exists.</p></details>
+      <details><summary>Does Gene Lab mint anything?</summary><p>No. Gene Lab is a deterministic simulator for preview and sharing. Onchain births will roll genes from contract randomness, so live children will differ.</p></details>
+    </div>
+    <p style="margin-top:34px" class="reveal">
+      <button class="btn btn-ghost" type="button" data-share="Mind creatures on @inkonchain. Mint parents, breed workers, merge minds, earn from fees. Every Noet works.">Share NOETICA on X</button>
+    </p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="/img/logo-v1.png?v=1-20261228" width="58" height="58" alt="NOETICA Mind Eye logo">
+        <div class="fname">NOETICA</div>
+        <p>Mind creatures on Ink. Mint parents, breed workers, merge minds, earn from fees. Every Noet works.</p>
+      </div>
+      <div>
+        <h4>Project</h4>
+        <ul>
+          <li><a href="/#mechanics">Mechanics</a></li>
+          <li><a href="/#lab">Gene Lab</a></li>
+          <li><a href="/economy">Economy</a></li>
+          <li><a href="/whitepaper">Whitepaper</a></li>
+          <li><a href="/docs">Docs</a></li>
+          <li><a href="/swap">Swap</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="/terms">Terms of Use</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/disclaimer">Disclaimer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contracts</h4>
+        <ul>
+          <li><span>Chain: Ink</span></li>
+          <li><span>NFT contract: not deployed yet</span></li>
+          <li><span>Mint: coming soon</span></li>
+          <li><span>Token: none yet</span></li>
+          <li><a href="/#waitlist">Waitlist: open</a></li>
+          <li><a href="https://x.com/inkonchain" target="_blank" rel="noopener">@inkonchain on X</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> NOETICA · noetica.ink</span>
+      <span>Design stage · No mint open yet · No returns promised</span>
+    </div>
+  </div>
+</footer>
+<button id="to-top" aria-label="Back to top">↑</button>
+<script src="/js/app-v1.js?v=1-20261228" defer></script>
+</body>
+</html>
