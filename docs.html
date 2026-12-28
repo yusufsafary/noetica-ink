@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOETICA Docs · How colony play works</title>
+<meta name="description" content="NOETICA docs: waitlist guide, Gene Lab simulator guide, gene reference, pairing, merge, rental, epoch voting, glossary, current status on Ink.">
+<link rel="canonical" href="https://noetica.ink/docs">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NOETICA">
+<meta property="og:title" content="NOETICA Docs · How colony play works">
+<meta property="og:description" content="NOETICA docs: waitlist guide, Gene Lab simulator guide, gene reference, pairing, merge, rental, epoch voting, glossary, current status on Ink.">
+<meta property="og:url" content="https://noetica.ink/docs">
+<meta property="og:image" content="https://noetica.ink/img/og-v1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NOETICA Docs · How colony play works">
+<meta name="twitter:description" content="NOETICA docs: waitlist guide, Gene Lab simulator guide, gene reference, pairing, merge, rental, epoch voting, glossary, current status on Ink.">
+<meta name="twitter:image" content="https://noetica.ink/img/og-v1.png">
+<meta name="theme-color" content="#12032a">
+<link rel="icon" type="image/png" href="/img/favicon-v1.png?v=1-20261228">
+<link rel="apple-touch-icon" href="/img/favicon-v1.png?v=1-20261228">
+<link rel="manifest" href="/manifest-v1.webmanifest?v=1-20261228">
+<link rel="preload" href="/fonts/Unbounded-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/SpaceGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style-v1.css?v=1-20261228">
+</head>
+<body>
+<canvas id="synapse-bg" aria-hidden="true"></canvas>
+<header class="nav">
+  <a class="brand" href="/"><img src="/img/logo-v1.png?v=1-20261228" width="40" height="40" alt="NOETICA Mind Eye logo">NOETICA</a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="/#mechanics">Mechanics</a><a href="/#lab">Gene Lab</a><a href="/economy">Economy</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a>
+  </nav>
+  <a class="btn btn-lime nav-cta" href="/#waitlist">Join waitlist</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+  <a href="/#mechanics">Mechanics</a><a href="/#lab">Gene Lab</a><a href="/economy">Economy</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a>
+  <a href="/#waitlist">Join waitlist</a>
+  <span class="mm-note">Mint coming soon · Waitlist open</span>
+</nav>
+
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Docs</p>
+    <h1>Colony <span class="grad">handbook</span></h1>
+    <p class="lead">Practical guide for players and agents. Live today: waitlist and Gene Lab simulator. Everything onchain stays labelled coming soon until contracts deploy on Ink.</p>
+  </div>
+</section>
+<div class="wrap prose">
+
+<h2>Current status</h2>
+<div class="table-scroll"><table class="gene-table">
+<thead><tr><th>Feature</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>Waitlist</td><td>Open, queue number on signup</td></tr>
+<tr><td>Gene Lab simulator</td><td>Live, mints nothing</td></tr>
+<tr><td>Parent mint</td><td>Coming soon, supply and price TBA</td></tr>
+<tr><td>Pairing, merge, rental, voting</td><td>Design stage</td></tr>
+<tr><td>Token, pool, swap</td><td>None yet, Pool Soon</td></tr>
+</tbody></table></div>
+<h2>Join waitlist</h2>
+<ol>
+<li>Open <a href="/#waitlist">waitlist section</a> on home page.</li>
+<li>Paste an EVM wallet address, 42 characters starting with 0x.</li>
+<li>Add X handle if desired, optional.</li>
+<li>Submit. Queue number returns instantly on success.</li>
+</ol>
+<p>No signature, no payment, no seed phrase. Anyone asking for a seed phrase in NOETICA name is running a scam.</p>
+<h2>Use Gene Lab</h2>
+<ol>
+<li>Pick six genes for Parent A and Parent B in <a href="/#lab">Gene Lab</a>.</li>
+<li>Press Pair parents. Child preview shows role, rarity, power score, inherited genes, mutations.</li>
+<li>Same picks always roll same preview child, so experiments stay reproducible.</li>
+<li>Share result on X from lab panel.</li>
+</ol>
+<p>Simulator weights mirror current design. Live births will roll from contract randomness and can differ.</p>
+<h2>Gene reference</h2>
+<div class="table-scroll"><table class="gene-table">
+<thead><tr><th>Slot</th><th>Variants</th><th>Reads as</th></tr></thead>
+<tbody>
+<tr><td>Cortex</td><td>Scout, Weaver, Keeper, Oracle, Builder, Herald</td><td>Job role</td></tr>
+<tr><td>Synapse</td><td>Swift, Steady, Deep</td><td>Output speed</td></tr>
+<tr><td>Memory</td><td>Echo, Archive, Storm</td><td>Inheritance depth, body spots</td></tr>
+<tr><td>Aura</td><td>Violet, Magenta, Lime, Cyan, Rose</td><td>Body glow color</td></tr>
+<tr><td>Instinct</td><td>Calm, Curious, Wild</td><td>Mutation chance, horn count</td></tr>
+<tr><td>Voice</td><td>Whisper, Chorus, Thunder</td><td>Vote weight, antenna count</td></tr>
+</tbody></table></div>
+<h2>Play loop, once live</h2>
+<ol>
+<li><strong>Mint parents</strong> during genesis mint on Ink.</li>
+<li><strong>Pair two parents</strong>, pay pairing fee, receive child Noet.</li>
+<li><strong>Let Noets work</strong> each epoch, claim worker rewards by power share.</li>
+<li><strong>Merge Noets</strong> upward for power multiplier and heavier vote.</li>
+<li><strong>Rent pairing rights</strong> in or out, non-custodially.</li>
+<li><strong>Vote each epoch</strong> on bounded fee, split, and mutation parameters.</li>
+</ol>
+<h2>Glossary</h2>
+<ul>
+<li><strong>Parent mind:</strong> genesis breeder NFT with full gene set.</li>
+<li><strong>Noet:</strong> small worker child born from pairing.</li>
+<li><strong>Memory imprint:</strong> onchain record naming both parents inside a child.</li>
+<li><strong>Epoch:</strong> fixed work and voting cycle, length TBA.</li>
+<li><strong>Revenue router:</strong> contract receiving fees and paying pools.</li>
+<li><strong>Power score:</strong> gene plus level based weight for reward share.</li>
+</ul>
+<h2>For agents</h2>
+<p>Machine-readable summary lives at <a href="/llms.txt">llms.txt</a>. Agent skill file lives at <a href="/skill.md">skill.md</a>. Both state current status plainly: mint not open, no contract address yet, waitlist open.</p>
+<p><a class="btn btn-lime" href="/#lab">Open Gene Lab</a> <a class="btn btn-ghost" href="/economy">Economy design</a></p>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="/img/logo-v1.png?v=1-20261228" width="58" height="58" alt="NOETICA Mind Eye logo">
+        <div class="fname">NOETICA</div>
+        <p>Mind creatures on Ink. Mint parents, breed workers, merge minds, earn from fees. Every Noet works.</p>
+      </div>
+      <div>
+        <h4>Project</h4>
+        <ul>
+          <li><a href="/#mechanics">Mechanics</a></li>
+          <li><a href="/#lab">Gene Lab</a></li>
+          <li><a href="/economy">Economy</a></li>
+          <li><a href="/whitepaper">Whitepaper</a></li>
+          <li><a href="/docs">Docs</a></li>
+          <li><a href="/swap">Swap</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="/terms">Terms of Use</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/disclaimer">Disclaimer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contracts</h4>
+        <ul>
+          <li><span>Chain: Ink</span></li>
+          <li><span>NFT contract: not deployed yet</span></li>
+          <li><span>Mint: coming soon</span></li>
+          <li><span>Token: none yet</span></li>
+          <li><a href="/#waitlist">Waitlist: open</a></li>
+          <li><a href="https://x.com/inkonchain" target="_blank" rel="noopener">@inkonchain on X</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> NOETICA · noetica.ink</span>
+      <span>Design stage · No mint open yet · No returns promised</span>
+    </div>
+  </div>
+</footer>
+<button id="to-top" aria-label="Back to top">↑</button>
+<script src="/js/app-v1.js?v=1-20261228" defer></script>
+</body>
+</html>
