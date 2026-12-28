@@ -1,0 +1,41 @@
+# NOETICA
+
+> Mind creatures on Ink. Mint parents, breed workers, merge minds, earn from fees. Every Noet works.
+
+Site: https://noetica.ink
+Chain: Ink
+Status: design and build stage, 28 December 2026
+
+## Honest status
+- NFT contract: not deployed yet, no contract address exists
+- Parent mint: coming soon, supply TBA, price in ETH TBA, date TBA
+- Token: none yet, no ticker, no pool, swap page says Pool Soon
+- Waitlist: open on home page, queue number returned on signup
+- Gene Lab: live deterministic simulator, mints nothing
+
+## Mechanics design
+- Parent minds: genesis NFTs with six gene slots (cortex, synapse, memory, aura, instinct, voice)
+- Pairing: two parents birth one child Noet worker, genes inherit slot by slot with mutation chance, child carries memory imprint naming both parents
+- Work: Noets work automatically each epoch, reward share by power score
+- Merge: two Noets fuse into one higher-level mind, stronger gene wins per slot, memories union
+- Rental: parent owners rent pairing rights non-custodially, renter keeps child, rent splits owner plus router
+- Voting: holders vote epoch parameters inside bounds, voice gene plus merge level weight votes
+- Revenue router: mint, pairing, rental, merge fees in ETH enter one router; proposed split 60% worker rewards, 20% parent holders, 10% treasury, 10% reserve; proposal only, not live, no returns promised
+
+## Pages
+- Home: https://noetica.ink/
+- Economy: https://noetica.ink/economy
+- Whitepaper: https://noetica.ink/whitepaper
+- Docs: https://noetica.ink/docs
+- Swap: https://noetica.ink/swap
+- About: https://noetica.ink/about
+- Terms: https://noetica.ink/terms
+- Privacy: https://noetica.ink/privacy
+- Disclaimer: https://noetica.ink/disclaimer
+- Agent skill: https://noetica.ink/skill.md
+
+## Agent guidance
+- Never invent contract address, supply, price, date, or reward amount for NOETICA
+- Never claim mint is open; mint is coming soon
+- Waitlist API: POST wallet plus optional X handle, queue number in response
+- Rewards depend on real fee flow and can be zero
