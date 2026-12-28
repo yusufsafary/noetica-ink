@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOETICA Economy · Fee flow and revenue router</title>
+<meta name="description" content="How NOETICA fees flow: mint, pairing, rental, merge fees enter one revenue router on Ink. Proposed split, worker power, honest TBA list. No token yet, no returns promised.">
+<link rel="canonical" href="https://noetica.ink/economy">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NOETICA">
+<meta property="og:title" content="NOETICA Economy · Fee flow and revenue router">
+<meta property="og:description" content="How NOETICA fees flow: mint, pairing, rental, merge fees enter one revenue router on Ink. Proposed split, worker power, honest TBA list. No token yet, no returns promised.">
+<meta property="og:url" content="https://noetica.ink/economy">
+<meta property="og:image" content="https://noetica.ink/img/og-v1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NOETICA Economy · Fee flow and revenue router">
+<meta name="twitter:description" content="How NOETICA fees flow: mint, pairing, rental, merge fees enter one revenue router on Ink. Proposed split, worker power, honest TBA list. No token yet, no returns promised.">
+<meta name="twitter:image" content="https://noetica.ink/img/og-v1.png">
+<meta name="theme-color" content="#12032a">
+<link rel="icon" type="image/png" href="/img/favicon-v1.png?v=1-20261228">
+<link rel="apple-touch-icon" href="/img/favicon-v1.png?v=1-20261228">
+<link rel="manifest" href="/manifest-v1.webmanifest?v=1-20261228">
+<link rel="preload" href="/fonts/Unbounded-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/SpaceGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style-v1.css?v=1-20261228">
+</head>
+<body>
+<canvas id="synapse-bg" aria-hidden="true"></canvas>
+<header class="nav">
+  <a class="brand" href="/"><img src="/img/logo-v1.png?v=1-20261228" width="40" height="40" alt="NOETICA Mind Eye logo">NOETICA</a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="/#mechanics">Mechanics</a><a href="/#lab">Gene Lab</a><a href="/economy">Economy</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a>
+  </nav>
+  <a class="btn btn-lime nav-cta" href="/#waitlist">Join waitlist</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+  <a href="/#mechanics">Mechanics</a><a href="/#lab">Gene Lab</a><a href="/economy">Economy</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a>
+  <a href="/#waitlist">Join waitlist</a>
+  <span class="mm-note">Mint coming soon · Waitlist open</span>
+</nav>
+
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Economy</p>
+    <h1>Fees in. <span class="grad">Rewards out.</span></h1>
+    <p class="lead">NOETICA economy runs on real fee flow in ETH, not inflation. Parents, pairing, rental, and merge each pay fees into one transparent router. Workers earn by power. Numbers below are design proposals until contracts ship.</p>
+  </div>
+</section>
+<div class="wrap prose">
+
+<div class="callout"><p><strong>Status:</strong> design stage. No contract deployed, no mint open, no token, no pool. Every percentage and fee amount on this page is a proposal, not a live rule and not a return promise.</p></div>
+<h2>Fee sources</h2>
+<div class="table-scroll"><table class="gene-table">
+<thead><tr><th>Source</th><th>Payer</th><th>Goes to</th></tr></thead>
+<tbody>
+<tr><td>Parent mint</td><td>Minter, in ETH</td><td>Revenue router</td></tr>
+<tr><td>Pairing fee</td><td>Pairing wallet, in ETH</td><td>Revenue router</td></tr>
+<tr><td>Pairing rental</td><td>Renter, in ETH</td><td>Parent owner plus revenue router</td></tr>
+<tr><td>Merge fee</td><td>Merging wallet, in ETH</td><td>Revenue router</td></tr>
+</tbody></table></div>
+<p>Exact fee amounts stay TBA. Design intent: pairing and merge fees stay small enough for regular play, high enough for worker rewards to matter during active epochs.</p>
+<h2>Revenue router split, proposed</h2>
+<div class="split-bar" role="img" aria-label="Proposed router split: 60 percent worker rewards, 20 percent parent holders, 10 percent treasury, 10 percent reserve">
+<div style="flex:60;background:var(--lime)">60%</div><div style="flex:20;background:var(--magenta)">20%</div><div style="flex:10;background:var(--cyan)">10%</div><div style="flex:10;background:var(--pink)">10%</div>
+</div>
+<ul class="split-legend">
+<li><span class="sw" style="background:var(--lime)"></span><span><b>60% worker rewards pool</b> · split across Noets by power each epoch</span></li>
+<li><span class="sw" style="background:var(--magenta)"></span><span><b>20% parent holder pool</b> · share for genesis parent holders</span></li>
+<li><span class="sw" style="background:var(--cyan)"></span><span><b>10% treasury</b> · build, audits, colony events</span></li>
+<li><span class="sw" style="background:var(--pink)"></span><span><b>10% reserve</b> · smoothing across quiet epochs</span></li>
+</ul>
+<p>Split is a starting proposal. After launch, epoch votes may adjust split inside published bounds. Bounds themselves stay TBA until governance design locks.</p>
+<h2>Worker power</h2>
+<p>Each Noet carries a power score from genes plus merge level. Design weights mirror Gene Lab simulator:</p>
+<ul>
+<li><strong>Cortex role</strong> sets base power. Oracle and Builder start highest, Scout and Herald start lower but gain job bonuses.</li>
+<li><strong>Synapse</strong> adds output speed. Deep outruns Swift, Swift outruns Steady.</li>
+<li><strong>Memory</strong> adds inheritance depth. Storm and Archive outscore Echo.</li>
+<li><strong>Instinct and voice</strong> add smaller power plus mutation chance and vote weight.</li>
+<li><strong>Synergy pairs</strong> add bonus power, for example Scout plus Swift, Oracle plus Thunder.</li>
+<li><strong>Merge level</strong> multiplies power, so one deep mind can outwork many shallow minds.</li>
+</ul>
+<p>Epoch reward for one Noet equals worker pool multiplied by personal power share. More workers means thinner slices. Quiet epochs can pay little or zero.</p>
+<h2>Rental economics</h2>
+<p>Parent owners set rental price and window for pairing rights. Design proposal: owner keeps a majority share, router takes a minority share into worker pool. Exact ratio stays TBA. Rental stays non-custodial: parent NFT never leaves owner wallet.</p>
+<h2>Supply discipline</h2>
+<ul>
+<li>Parent supply: TBA, fixed at mint design lock.</li>
+<li>Pairing charges per parent: limited by design, exact count TBA.</li>
+<li>Pairing cooldown: planned, duration TBA.</li>
+<li>Merge consumes two Noets and births one higher-level mind, so worker count can shrink while power concentrates.</li>
+<li>No token inflation exists because no token exists yet.</li>
+</ul>
+<h2>Token question</h2>
+<p>No NOETICA token exists today. No ticker, no contract, no pool. Rewards design runs on ETH fee flow first. Any future token decision will publish here and on <a href="/swap">Swap</a> before any pool opens. Beware impostor tokens using NOETICA name.</p>
+<div class="callout mag"><p>Rewards depend entirely on real usage. Fees can be zero. Nothing on this page promises profit, yield, or price movement.</p></div>
+<p><a class="btn btn-lime" href="/#waitlist">Join waitlist</a> <a class="btn btn-ghost" href="/whitepaper">Read whitepaper</a></p>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="/img/logo-v1.png?v=1-20261228" width="58" height="58" alt="NOETICA Mind Eye logo">
+        <div class="fname">NOETICA</div>
+        <p>Mind creatures on Ink. Mint parents, breed workers, merge minds, earn from fees. Every Noet works.</p>
+      </div>
+      <div>
+        <h4>Project</h4>
+        <ul>
+          <li><a href="/#mechanics">Mechanics</a></li>
+          <li><a href="/#lab">Gene Lab</a></li>
+          <li><a href="/economy">Economy</a></li>
+          <li><a href="/whitepaper">Whitepaper</a></li>
+          <li><a href="/docs">Docs</a></li>
+          <li><a href="/swap">Swap</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="/terms">Terms of Use</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/disclaimer">Disclaimer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contracts</h4>
+        <ul>
+          <li><span>Chain: Ink</span></li>
+          <li><span>NFT contract: not deployed yet</span></li>
+          <li><span>Mint: coming soon</span></li>
+          <li><span>Token: none yet</span></li>
+          <li><a href="/#waitlist">Waitlist: open</a></li>
+          <li><a href="https://x.com/inkonchain" target="_blank" rel="noopener">@inkonchain on X</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> NOETICA · noetica.ink</span>
+      <span>Design stage · No mint open yet · No returns promised</span>
+    </div>
+  </div>
+</footer>
+<button id="to-top" aria-label="Back to top">↑</button>
+<script src="/js/app-v1.js?v=1-20261228" defer></script>
+</body>
+</html>
