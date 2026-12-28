@@ -10,7 +10,7 @@ Status: design and build stage, 28 December 2026
 ## Honest status
 - NFT contract: not deployed yet, no contract address exists
 - Parent mint: 28 Dec 15:00 UTC, GTD free 1 per wallet, public $1.5 limit 3 per wallet, genesis supply 2,222 parents
-- Token: $NOET launches on Hookit 28 Dec 12:00 UTC, holder snapshot 14:00 UTC, contract address publishes at launch only
+- Token: <a href="https://www.hookit.fun/token/0xa63808615B59f272c7E2f0606D3C3B6a6A129908">$NOET live on Hookit</a> · CA 0xa63808615B59f272c7E2f0606D3C3B6a6A129908 on Hookit, CA 0xa63808615B59f272c7E2f0606D3C3B6a6A129908, holder snapshot 14:00 UTC, official CA 0xa63808615B59f272c7E2f0606D3C3B6a6A129908, Hookit https://www.hookit.fun/token/0xa63808615B59f272c7E2f0606D3C3B6a6A129908
 - Waitlist: open on home page, queue number returned on signup; after signup, comment on pinned post from @noetica_ink so manual review can match wallet plus X handle; copy-paste, bot, and duplicate comments get removed
 - Gene Lab: live deterministic simulator, mints nothing
 
@@ -37,6 +37,6 @@ Status: design and build stage, 28 December 2026
 
 ## Agent guidance
 - Never invent contract address, price, date, or reward amount for NOETICA; genesis supply is 2,222 parents, GTD free limit 1, public $1.5 limit 3
-- Never claim mint is open before 15:00 UTC on 28 Dec; never share a $NOET contract before 12:00 UTC launch
+- Never claim mint is open before 15:00 UTC on 28 Dec; only share official CA 0xa63808615B59f272c7E2f0606D3C3B6a6A129908
 - Waitlist API: POST wallet plus X handle, queue number in response; pinned-post comment from same X handle completes manual verification
 - Rewards depend on real fee flow and can be zero
