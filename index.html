@@ -26,7 +26,7 @@
 <link rel="manifest" href="/manifest-v3.webmanifest?v=3-20261228-0930">
 <link rel="preload" href="/fonts/Unbounded-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/SpaceGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/style-v6.css?v=6-20261228-0955">
+<link rel="stylesheet" href="/css/style-v7.css?v=7-20261228-1030">
 </head>
 <body>
 <canvas id="synapse-bg" aria-hidden="true"></canvas>
@@ -63,13 +63,10 @@
         <div class="hero-actions">
           <a class="btn btn-lime" href="#waitlist">Join waitlist</a>
           <a class="btn btn-ghost" href="#lab">Open Gene Lab ↓</a>
-          <a class="btn btn-ghost" href="https://x.com/noetica_ink" target="_blank" rel="noopener">Follow @noetica_ink</a>
         </div>
         <div class="hero-registry">
           <div><span>Parent mint</span><b>Coming soon</b></div>
           <div><span>Waitlist</span><b id="wl-count">Queue open</b></div>
-          <div><span>Contract</span><b>Not deployed yet</b></div>
-          <div><span>Chain</span><b>Ink</b></div>
           <div><span>Official X</span><b><a href="https://x.com/noetica_ink" target="_blank" rel="noopener">@noetica_ink</a></b></div>
         </div>
       </div>
@@ -137,99 +134,37 @@
 </section>
 
 
-<section id="loop">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Plate I · Living loop</p>
-      <h2>One colony, <span class="grad">five moves</span></h2>
-      <p class="lead">Parents hold genes. Pairing births workers. Workers earn from real fee flow. Merging raises power. Voting steers each epoch. Nothing sits idle inside a wallet.</p>
-    </div>
-    <div class="loop reveal">
-      <div class="loop-step"><div class="k">Move 01</div><h3>Mint parents</h3><p>Genesis parent minds carry six gene slots: cortex, synapse, memory, aura, instinct, voice.</p></div>
-      <div class="loop-step"><div class="k">Move 02</div><h3>Pair and breed</h3><p>Two parents pair, pay a pairing fee in ETH, birth one child Noet with inherited genes plus mutation chance.</p></div>
-      <div class="loop-step"><div class="k">Move 03</div><h3>Noets work</h3><p>Each Noet works automatically every epoch. Power score sets reward share from fee revenue.</p></div>
-      <div class="loop-step"><div class="k">Move 04</div><h3>Merge and rent</h3><p>Merge two Noets into one higher-level mind, or rent pairing rights from a parent owner.</p></div>
-      <div class="loop-step"><div class="k">Move 05</div><h3>Vote and earn</h3><p>Holders vote epoch parameters. Fees route through a transparent revenue router.</p></div>
-    </div>
-  </div>
-</section>
 
 <section id="mechanics">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">Plate II · Mechanics</p>
-      <h2>Genes decide <span class="grad">role and power</span></h2>
-      <p class="lead">Design below is final in shape, open in numbers. Supply, prices, fees, epoch length stay TBA until contracts ship. No figure here is a promise.</p>
+      <p class="eyebrow">Plate I · Living loop</p>
+      <h2>Parents think. <span class="grad">Noets work.</span></h2>
+      <p class="lead">One colony, five moves. Numbers stay TBA until contracts ship. Full design lives in <a href="/whitepaper">Whitepaper</a>.</p>
     </div>
-    <div class="grid grid-3">
-      <article class="card reveal"><span class="node-dot "></span>
-      <div class="num">01</div><h3>Parent minds</h3><p>Genesis NFTs with full gene sets and pairing charges. Parents anchor a bloodline: every child inherits memory fragments from both parents, so lineage stays visible onchain forever.</p>
-      <div class="tag"><span class="chip">Mint coming soon</span></div></article>
-      <article class="card reveal"><span class="node-dot m"></span>
-      <div class="num">02</div><h3>Pairing and birth</h3><p>Pair any two parents, including one rented parent. Child genes roll from both parents slot by slot, with a small mutation chance driven by instinct genes. Cooldown plus limited charges keep supply honest.</p>
-      <div class="tag"><span class="chip">Fee in ETH · amount TBA</span></div></article>
-      <article class="card reveal"><span class="node-dot c"></span>
-      <div class="num">03</div><h3>Worker Noets</h3><p>Children are small worker minds, not display pieces. Cortex gene sets a job: Scout, Weaver, Keeper, Oracle, Builder, Herald. Each job shapes how power converts into epoch rewards.</p>
-      <div class="tag"><span class="chip">Auto-work each epoch</span></div></article>
-      <article class="card reveal"><span class="node-dot p"></span>
-      <div class="num">04</div><h3>Merge minds</h3><p>Merge two Noets into one mind one level higher. Stronger gene wins each slot, memories union, synapse ring grows. Merged minds carry a power multiplier, so depth beats raw count.</p>
-      <div class="tag"><span class="chip">Level cap TBA</span></div></article>
-      <article class="card reveal"><span class="node-dot "></span>
-      <div class="num">05</div><h3>Pairing rental</h3><p>Parent owners list pairing rights for rent, non-custodial and time-boxed. Renter pairs a rented parent with an owned parent and keeps a child. Rent splits between owner and revenue router.</p>
-      <div class="tag"><span class="chip">Design stage</span></div></article>
-      <article class="card reveal"><span class="node-dot m"></span>
-      <div class="num">06</div><h3>Epoch voting</h3><p>Every epoch, holders vote inside safe bounds: pairing fee band, router split, mutation rate. Voice gene plus merge level set vote weight. Results apply next epoch, fully onchain.</p>
-      <div class="tag"><span class="chip">Bounds TBA</span></div></article>
+    <div class="loop-ledger reveal">
+      <div class="loop-row"><span class="num">01</span><h3>Mint parents</h3><p>Genesis minds carry six genes: cortex, synapse, memory, aura, instinct, voice.</p><span class="chip">Coming soon</span></div>
+      <div class="loop-row"><span class="num">02</span><h3>Breed workers</h3><p>Two parents pair for an ETH fee. Child inherits genes slot by slot, plus mutation chance.</p><span class="chip">Fee TBA</span></div>
+      <div class="loop-row"><span class="num">03</span><h3>Noets work</h3><p>Children work automatically each epoch. Cortex sets job, power score sets reward share.</p><span class="chip">Auto-work</span></div>
+      <div class="loop-row"><span class="num">04</span><h3>Merge minds</h3><p>Two Noets fuse into one higher-level mind. Stronger gene wins, memories union.</p><span class="chip">Level cap TBA</span></div>
+      <div class="loop-row"><span class="num">05</span><h3>Rent pairing</h3><p>Owners rent pairing rights non-custodially. Renter keeps a child, rent splits with router.</p><span class="chip">Design stage</span></div>
+      <div class="loop-row"><span class="num">06</span><h3>Vote epochs</h3><p>Voice gene plus merge level set vote weight over fees, router split, mutation rate.</p><span class="chip">Bounds TBA</span></div>
+    </div>
+    <div class="creature-strip reveal" id="creatures">
+      <article class="creature-card"><div class="stage" data-creature="parent"></div><h3>Parent mind</h3><p>Genesis breeder, bloodline root.</p></article>
+      <article class="creature-card small"><div class="stage" data-creature="child"></div><h3>Child Noet</h3><p>Small worker, memory imprint included.</p></article>
+      <article class="creature-card"><div class="stage" data-creature="merged"></div><h3>Merged mind</h3><p>Higher level, heavier vote.</p></article>
     </div>
   </div>
 </section>
 
-<section id="creatures">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Plate III · Creatures</p>
-      <h2>Parents think. <span class="grad">Noets work.</span></h2>
-      <p class="lead">One eye, one mind, one job. Horns signal instinct, antennae signal voice, body spots signal memory depth, synapse ring signals merge level.</p>
-    </div>
-    <div class="grid grid-3">
-      <article class="creature-card reveal">
-        <div class="stage" data-creature="parent"></div>
-        <h3>Parent mind</h3>
-        <p>Genesis breeder. Full gene set, pairing charges, bloodline root. Rarer cortex and aura genes raise rental demand.</p>
-      </article>
-      <article class="creature-card small reveal">
-        <div class="stage" data-creature="child"></div>
-        <h3>Child Noet</h3>
-        <p>Small worker born from two parents. Inherits genes plus memory imprint, starts working from birth epoch.</p>
-      </article>
-      <article class="creature-card reveal">
-        <div class="stage" data-creature="merged"></div>
-        <h3>Merged mind</h3>
-        <p>Two Noets fused into one higher-level mind. Union of memories, stronger genes, brighter synapse ring, heavier vote.</p>
-      </article>
-    </div>
-    <div class="table-scroll reveal" style="margin-top:22px">
-      <table class="gene-table">
-        <thead><tr><th>Gene slot</th><th>Variants</th><th>Effect</th></tr></thead>
-        <tbody>
-          <tr><td>Cortex</td><td>Scout · Weaver · Keeper · Oracle · Builder · Herald</td><td>Sets job role and base power</td></tr>
-          <tr><td>Synapse</td><td>Swift · Steady · Deep</td><td>Work speed and epoch output</td></tr>
-          <tr><td>Memory</td><td>Echo · Archive · Storm</td><td>Inheritance strength, memory imprint depth</td></tr>
-          <tr><td>Aura</td><td>Violet · Magenta · Lime · Cyan · Rose</td><td>Glow color, rarity signal, rental appeal</td></tr>
-          <tr><td>Instinct</td><td>Calm · Curious · Wild</td><td>Mutation chance during pairing</td></tr>
-          <tr><td>Voice</td><td>Whisper · Chorus · Thunder</td><td>Epoch vote weight</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
 
 <section id="lab">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">Plate IV · Gene Lab</p>
+      <p class="eyebrow">Plate II · Gene Lab</p>
       <h2>Preview a child <span class="grad">before mint</span></h2>
-      <p class="lead">Pick genes for two parents and run a pairing. Same picks always roll same child here, so results stay reproducible and shareable.</p>
+      <p class="lead">Pick genes for two parents, run a pairing, share a child preview.</p>
     </div>
     <div class="lab reveal">
       <span class="lab-badge">Simulator · No NFT minted</span>
@@ -265,7 +200,7 @@
 <section id="router">
   <div class="wrap router">
     <div class="reveal">
-      <p class="eyebrow">Plate V · Revenue router</p>
+      <p class="eyebrow">Plate III · Revenue router</p>
       <h2 style="font-size:clamp(30px,5.4vw,52px);margin:16px 0 14px">Fees flow <span class="grad">in public</span></h2>
       <p class="lead">Mint fees, pairing fees, rental fees, merge fees all enter one router contract. Router pays worker rewards, parent holder share, treasury, reserve. Every split stays readable onchain, epoch by epoch.</p>
       <p style="margin-top:20px"><a class="btn btn-ghost" href="/economy">Read economy design</a></p>
@@ -283,33 +218,11 @@
         <li><span class="sw" style="background:var(--cyan)"></span><span><b>Treasury</b> · build, audits, colony events</span></li>
         <li><span class="sw" style="background:var(--pink)"></span><span><b>Reserve</b> · smoothing across quiet epochs</span></li>
       </ul>
-      <p style="color:var(--faint);font-size:14.5px;margin-top:16px">Split above is a design proposal, not final and not live. Epoch votes may adjust split inside published bounds after launch. Rewards depend on real fee flow and can be zero in quiet epochs. No returns promised.</p>
+      <p style="color:var(--faint);font-size:14.5px;margin-top:16px">Split is a design proposal, not final, not live. Rewards depend on real fee flow, can be zero. No returns promised.</p>
     </div>
   </div>
 </section>
 
-<section id="status">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Plate VI · Honest status</p>
-      <h2>What exists <span class="grad">right now</span></h2>
-      <p class="lead">NOETICA is in design and build stage. No contract, no mint, no token, no pool yet. Waitlist is real and open. Everything else stays labelled until live.</p>
-    </div>
-    <div class="table-scroll reveal">
-      <table class="gene-table">
-        <thead><tr><th>Item</th><th>Status</th><th>Note</th></tr></thead>
-        <tbody>
-          <tr><td>NFT contract</td><td>Not deployed</td><td>Address will publish here after deployment on Ink</td></tr>
-          <tr><td>Parent mint</td><td>Coming soon</td><td>Supply and price in ETH stay TBA</td></tr>
-          <tr><td>Pairing, merge, rental</td><td>Design stage</td><td>Mechanics described in whitepaper, numbers TBA</td></tr>
-          <tr><td>Token and pool</td><td>None yet</td><td>Swap page stays honest: Pool Soon</td></tr>
-          <tr><td>Gene Lab</td><td>Live simulator</td><td>Preview only, mints nothing</td></tr>
-          <tr><td>Waitlist</td><td>Open</td><td>Queue number returned on signup</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
 
 <section id="waitlist">
   <div class="wrap">
@@ -357,9 +270,6 @@
       <details><summary>Is mint open?</summary><p>No. Parent mint is coming soon. Contract is not deployed yet, supply and price stay TBA. Waitlist is open now, and queue number returns on signup.</p></details>
       <details><summary>How does a Noet earn?</summary><p>Each epoch, fees from mint, pairing, rental, and merge enter a revenue router. Worker pool splits across Noets by power score: cortex role, synapse speed, memory depth, merge level. Quiet epochs can pay little or zero. No returns are promised.</p></details>
       <details><summary>What makes NOETICA different?</summary><p>Children inherit memory, not just traits. A Noet carries imprint fragments from both parents, merge unions two memory sets into one mind, voice genes turn holders into epoch voters. Colony history compounds inside creatures themselves.</p></details>
-      <details><summary>Can pairing rights be rented?</summary><p>Yes, by design. Parent owners list pairing rights non-custodially for a set window. Renter pairs a rented parent with an owned parent and keeps a child. Rent splits between owner and router.</p></details>
-      <details><summary>Is there a token?</summary><p>Not yet. No token contract, no pool, no ticker announcement. Rewards design runs on ETH fee flow first. Swap page will stay Pool Soon until a real pool exists.</p></details>
-      <details><summary>Does Gene Lab mint anything?</summary><p>No. Gene Lab is a deterministic simulator for preview and sharing. Onchain births will roll genes from contract randomness, so live children will differ.</p></details>
     </div>
     <p style="margin-top:34px" class="reveal">
       <button class="btn btn-ghost" type="button" data-share="Mind creatures on @inkonchain. Mint parents, breed workers, merge minds, earn from fees. Every Noet works.">Share NOETICA on X</button>
@@ -416,6 +326,6 @@
   </div>
 </footer>
 <button id="to-top" aria-label="Back to top">↑</button>
-<script src="/js/app-v6.js?v=6-20261228-0955" defer></script>
+<script src="/js/app-v7.js?v=7-20261228-1030" defer></script>
 </body>
 </html>
