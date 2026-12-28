@@ -9,8 +9,8 @@ Status: design and build stage, 28 December 2026
 
 ## Honest status
 - NFT contract: not deployed yet, no contract address exists
-- Parent mint: tonight 28 Dec 22:00 WIB / 15:00 UTC, GTD free 1 per wallet, public $1.5 limit 3 per wallet, supply TBA
-- Token: $NOET launches on Hookit tonight 28 Dec 19:00 WIB / 12:00 UTC, holder snapshot 21:00 WIB / 14:00 UTC, contract address publishes at launch only
+- Parent mint: 28 Dec 15:00 UTC, GTD free 1 per wallet, public $1.5 limit 3 per wallet, supply TBA
+- Token: $NOET launches on Hookit 28 Dec 12:00 UTC, holder snapshot 14:00 UTC, contract address publishes at launch only
 - Waitlist: open on home page, queue number returned on signup; after signup, comment on pinned post from @noetica_ink so manual review can match wallet plus X handle; copy-paste, bot, and duplicate comments get removed
 - Gene Lab: live deterministic simulator, mints nothing
 
@@ -37,6 +37,6 @@ Status: design and build stage, 28 December 2026
 
 ## Agent guidance
 - Never invent contract address, supply, price, date, or reward amount for NOETICA
-- Never claim mint is open before 22:00 WIB tonight; never share a $NOET contract before 19:00 WIB launch
+- Never claim mint is open before 15:00 UTC on 28 Dec; never share a $NOET contract before 12:00 UTC launch
 - Waitlist API: POST wallet plus X handle, queue number in response; pinned-post comment from same X handle completes manual verification
 - Rewards depend on real fee flow and can be zero
