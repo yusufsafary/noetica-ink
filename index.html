@@ -26,7 +26,7 @@
 <link rel="manifest" href="/manifest-v3.webmanifest?v=3-20261228-0930">
 <link rel="preload" href="/fonts/Unbounded-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/SpaceGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/style-v4.css?v=4-20261228-0940">
+<link rel="stylesheet" href="/css/style-v6.css?v=6-20261228-0955">
 </head>
 <body>
 <canvas id="synapse-bg" aria-hidden="true"></canvas>
@@ -74,7 +74,7 @@
         </div>
       </div>
       <figure class="specimen">
-        <div class="specimen-plate"><div class="eye-stage" id="eye-stage">
+        <div class="specimen-plate"><div class="eye-stage" id="eye-stage" tabindex="0" role="img" aria-label="Living Mind Eye specimen. Drag or use arrow keys, press space to blink.">
   <div class="eye-halo" aria-hidden="true"></div>
   <svg viewBox="0 0 600 600" role="img" aria-label="NOETICA Mind Eye, a living eye with glowing synapse nodes">
     <defs>
@@ -118,12 +118,15 @@
           <circle cx="322" cy="326" r="5" fill="#ffffff" opacity=".55"/>
         </g>
       </g>
+      <path id="lid-top" class="eyelid" d="M28 300 Q300 108 572 300 Q300 236 28 300 Z" fill="#2a1150"/>
+      <path id="lid-top-edge" class="eyelid" d="M28 300 Q300 108 572 300" fill="none" stroke="#ff4fd8" stroke-width="7" stroke-linecap="round"/>
+      <path id="lid-bottom" class="eyelid" d="M28 300 Q300 492 572 300 Q300 364 28 300 Z" fill="#221040"/>
       <path d="M28 300 Q300 108 572 300" fill="none" stroke="#ff4fd8" stroke-width="7" stroke-linecap="round"/>
       <path d="M28 300 Q300 492 572 300" fill="none" stroke="#8b3dff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
     </g>
   </svg>
 </div>
-<p class="eye-caption">Fig. 1 · Mind Eye, follows your cursor</p></div>
+<p class="eye-caption"><span>Fig. 1 · Mind Eye specimen</span><span class="hint">Drag me · I blink</span></p></div>
         <figcaption><span>Specimen 001</span><span>Mind Eye · genesis observation</span></figcaption>
       </figure>
     </div>
@@ -413,6 +416,6 @@
   </div>
 </footer>
 <button id="to-top" aria-label="Back to top">↑</button>
-<script src="/js/app-v4.js?v=4-20261228-0940" defer></script>
+<script src="/js/app-v6.js?v=6-20261228-0955" defer></script>
 </body>
 </html>
