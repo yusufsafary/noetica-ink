@@ -8,13 +8,14 @@ Mind creatures on Ink. Mint parents, breed workers, merge minds, earn from fees.
 - Mint: coming soon, supply TBA, price in ETH TBA, date TBA
 - Token and pool: none yet, swap is Pool Soon
 - Waitlist: open at https://noetica.ink/#waitlist
+- Official X: @noetica_ink, https://x.com/noetica_ink
 - Gene Lab simulator: live at https://noetica.ink/#lab, mints nothing
 
 ## What an agent can do now
 1. Explain mechanics from https://noetica.ink/whitepaper and https://noetica.ink/docs
 2. Help a user preview children in Gene Lab simulator
 3. Help a user join waitlist with an EVM wallet address plus optional X handle
-4. Share NOETICA on X with honest status: mint coming soon, waitlist open
+4. Share NOETICA on X with honest status: mint coming soon, waitlist open, official account @noetica_ink
 
 ## Hard rules
 - Never invent contract address, supply, price, launch date, or reward amount
