@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOETICA Whitepaper · Mind creatures on Ink</title>
+<meta name="description" content="NOETICA whitepaper: parent minds, pairing and gene inheritance, worker Noets, merge, pairing rental, epoch voting, revenue router on Ink. Design stage, mint coming soon.">
+<link rel="canonical" href="https://noetica.ink/whitepaper">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NOETICA">
+<meta property="og:title" content="NOETICA Whitepaper · Mind creatures on Ink">
+<meta property="og:description" content="NOETICA whitepaper: parent minds, pairing and gene inheritance, worker Noets, merge, pairing rental, epoch voting, revenue router on Ink. Design stage, mint coming soon.">
+<meta property="og:url" content="https://noetica.ink/whitepaper">
+<meta property="og:image" content="https://noetica.ink/img/og-v1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NOETICA Whitepaper · Mind creatures on Ink">
+<meta name="twitter:description" content="NOETICA whitepaper: parent minds, pairing and gene inheritance, worker Noets, merge, pairing rental, epoch voting, revenue router on Ink. Design stage, mint coming soon.">
+<meta name="twitter:image" content="https://noetica.ink/img/og-v1.png">
+<meta name="theme-color" content="#12032a">
+<link rel="icon" type="image/png" href="/img/favicon-v1.png?v=1-20261228">
+<link rel="apple-touch-icon" href="/img/favicon-v1.png?v=1-20261228">
+<link rel="manifest" href="/manifest-v1.webmanifest?v=1-20261228">
+<link rel="preload" href="/fonts/Unbounded-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/SpaceGrotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style-v1.css?v=1-20261228">
+</head>
+<body>
+<canvas id="synapse-bg" aria-hidden="true"></canvas>
+<header class="nav">
+  <a class="brand" href="/"><img src="/img/logo-v1.png?v=1-20261228" width="40" height="40" alt="NOETICA Mind Eye logo">NOETICA</a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="/#mechanics">Mechanics</a><a href="/#lab">Gene Lab</a><a href="/economy">Economy</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a>
+  </nav>
+  <a class="btn btn-lime nav-cta" href="/#waitlist">Join waitlist</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+  <a href="/#mechanics">Mechanics</a><a href="/#lab">Gene Lab</a><a href="/economy">Economy</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a>
+  <a href="/#waitlist">Join waitlist</a>
+  <span class="mm-note">Mint coming soon · Waitlist open</span>
+</nav>
+
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Whitepaper</p>
+    <h1>Minds that <span class="grad">remember and work</span></h1>
+    <p class="lead">Version 0.1, design stage. Mechanics shape is settled, numeric parameters stay TBA until contracts deploy on Ink. Nothing here is an offer, a sale, or a return promise.</p>
+  </div>
+</section>
+<div class="wrap prose">
+
+<nav class="toc" aria-label="Whitepaper sections">
+<a href="#vision">Vision</a><a href="#creatures">Creatures</a><a href="#genes">Genes</a><a href="#pairing">Pairing</a><a href="#work">Work epochs</a><a href="#merge">Merge</a><a href="#rental">Rental</a><a href="#voting">Voting</a><a href="#router">Router</a><a href="#risks">Risks</a><a href="#roadmap">Roadmap</a>
+</nav>
+<h2 id="vision">1. Vision</h2>
+<p>Most NFT collections freeze at mint. NOETICA starts at mint. Parent minds breed worker children, children inherit memory from both parents, merged minds fuse two histories into one, holders steer colony rules epoch by epoch. A wallet becomes a small living colony, and every creature inside earns or loses relevance through play, not hype alone.</p>
+<p>Three ideas carry design:</p>
+<ul>
+<li><strong>Thought as labor.</strong> Noets work automatically each epoch. Ownership means running a workforce, not holding a picture.</li>
+<li><strong>Memory as inheritance.</strong> Children carry imprint fragments from parents. Bloodlines stay readable, merge unions histories, colony past compounds inside creatures.</li>
+<li><strong>Fees as fuel.</strong> Mint, pairing, rental, and merge fees fund rewards through one public router. No hidden emission schedule.</li>
+</ul>
+<h2 id="creatures">2. Creatures</h2>
+<h3>Parent minds</h3>
+<p>Genesis NFTs, minted once supply and price lock. Each parent holds six gene slots, a set of pairing charges, and a bloodline root record. Parents can pair, can rent out pairing rights, and share parent holder pool from router.</p>
+<h3>Child Noets</h3>
+<p>Small worker minds born from pairing two parents. Each Noet holds inherited genes, a memory imprint naming both parents, a cortex job, and a power score. Noets work every epoch from birth and can merge upward.</p>
+<h3>Merged minds</h3>
+<p>Fusion of two Noets into one mind one level higher. Stronger gene wins each slot, memory sets union, synapse ring brightens, vote weight grows. Merge is permanent and consumes both inputs.</p>
+<h2 id="genes">3. Genes</h2>
+<div class="table-scroll"><table class="gene-table">
+<thead><tr><th>Slot</th><th>Variants</th><th>Function</th></tr></thead>
+<tbody>
+<tr><td>Cortex</td><td>Scout, Weaver, Keeper, Oracle, Builder, Herald</td><td>Job role and base power</td></tr>
+<tr><td>Synapse</td><td>Swift, Steady, Deep</td><td>Epoch output speed</td></tr>
+<tr><td>Memory</td><td>Echo, Archive, Storm</td><td>Inheritance strength and imprint depth</td></tr>
+<tr><td>Aura</td><td>Violet, Magenta, Lime, Cyan, Rose</td><td>Glow, rarity signal, rental appeal</td></tr>
+<tr><td>Instinct</td><td>Calm, Curious, Wild</td><td>Mutation chance at birth</td></tr>
+<tr><td>Voice</td><td>Whisper, Chorus, Thunder</td><td>Epoch vote weight</td></tr>
+</tbody></table></div>
+<p>Job flavor: Scouts gain on fresh fee flow, Weavers lift nearby workers, Keepers steady quiet epochs, Oracles read votes early, Builders grow colony capacity, Heralds raise rental visibility. Exact job formulas stay TBA and will publish before mint.</p>
+<h2 id="pairing">4. Pairing and birth</h2>
+<ol>
+<li>Choose two parents. One may be rented, both may be owned.</li>
+<li>Pay pairing fee in ETH. Fee enters revenue router.</li>
+<li>Contract rolls each gene slot from parent A, parent B, or mutation pool. Instinct genes raise mutation odds.</li>
+<li>Child Noet mints to pairing wallet with memory imprint naming both parents.</li>
+<li>Both parents enter cooldown and spend one pairing charge each.</li>
+</ol>
+<p>Cooldown length, charge count, fee amount, mutation base rate: all TBA. Gene Lab simulator previews inheritance logic with deterministic rolls; live births will use contract randomness.</p>
+<h2 id="work">5. Work epochs</h2>
+<p>Time inside NOETICA runs in epochs. Epoch length stays TBA. During each epoch, fees accumulate in router. At epoch close, worker pool splits across all living Noets by power share. Claims open per wallet. Unclaimed rewards handling, expiry, and gas design will publish in Docs before launch.</p>
+<h2 id="merge">6. Merge</h2>
+<p>Select two Noets, pay merge fee in ETH, receive one merged mind one level higher. Gene resolution favors stronger variant per slot, with mutation chance on tied slots. Memory imprints union, so merged mind carries both family histories. Power multiplier per level and level cap stay TBA. Merge cannot be undone.</p>
+<h2 id="rental">7. Pairing rental</h2>
+<p>Parent owners list pairing rights with price and window. Listing stays non-custodial: parent NFT remains in owner wallet, contract grants pairing permission only. Renter pairs rented parent with an owned parent and keeps resulting child. Rent splits between owner and router, ratio TBA. Rental cannot move, sell, or merge a parent.</p>
+<h2 id="voting">8. Epoch voting</h2>
+<p>Holders vote once per epoch on bounded parameters: pairing fee band, router split, mutation rate. Voice gene and merge level weight each vote. Bounds prevent sudden capture: no single epoch can zero worker pool or explode fees. Winning values apply next epoch. Bound values stay TBA.</p>
+<h2 id="router">9. Revenue router</h2>
+<p>One router contract receives mint, pairing, rental share, and merge fees. Proposed starting split: 60% worker rewards, 20% parent holders, 10% treasury, 10% reserve. Split is a proposal, not live. Router balances and epoch payouts stay public onchain.</p>
+<h2 id="risks">10. Risks and honesty</h2>
+<ul>
+<li>Contracts are not deployed yet. Design can change before launch.</li>
+<li>Rewards depend on real fee flow and can be zero.</li>
+<li>NFT values can fall to zero. Merge and pairing spend real ETH.</li>
+<li>Smart contract risk exists in any onchain system. Audit status will publish before mint.</li>
+<li>No token exists. Any token claiming NOETICA affiliation today is an impostor.</li>
+</ul>
+<h2 id="roadmap">11. Roadmap, no dates promised</h2>
+<ol>
+<li><strong>Now:</strong> design, Gene Lab simulator, waitlist open.</li>
+<li><strong>Next:</strong> contract build, numeric parameter lock, audit.</li>
+<li><strong>Then:</strong> parent mint on Ink, pairing live.</li>
+<li><strong>Later:</strong> merge, rental market, epoch voting, router payouts.</li>
+</ol>
+<p>Order may change. Dates publish only when ready.</p>
+<p><a class="btn btn-lime" href="/#waitlist">Join waitlist</a> <a class="btn btn-ghost" href="/docs">Read docs</a></p>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="/img/logo-v1.png?v=1-20261228" width="58" height="58" alt="NOETICA Mind Eye logo">
+        <div class="fname">NOETICA</div>
+        <p>Mind creatures on Ink. Mint parents, breed workers, merge minds, earn from fees. Every Noet works.</p>
+      </div>
+      <div>
+        <h4>Project</h4>
+        <ul>
+          <li><a href="/#mechanics">Mechanics</a></li>
+          <li><a href="/#lab">Gene Lab</a></li>
+          <li><a href="/economy">Economy</a></li>
+          <li><a href="/whitepaper">Whitepaper</a></li>
+          <li><a href="/docs">Docs</a></li>
+          <li><a href="/swap">Swap</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="/terms">Terms of Use</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/disclaimer">Disclaimer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contracts</h4>
+        <ul>
+          <li><span>Chain: Ink</span></li>
+          <li><span>NFT contract: not deployed yet</span></li>
+          <li><span>Mint: coming soon</span></li>
+          <li><span>Token: none yet</span></li>
+          <li><a href="/#waitlist">Waitlist: open</a></li>
+          <li><a href="https://x.com/inkonchain" target="_blank" rel="noopener">@inkonchain on X</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> NOETICA · noetica.ink</span>
+      <span>Design stage · No mint open yet · No returns promised</span>
+    </div>
+  </div>
+</footer>
+<button id="to-top" aria-label="Back to top">↑</button>
+<script src="/js/app-v1.js?v=1-20261228" defer></script>
+</body>
+</html>
