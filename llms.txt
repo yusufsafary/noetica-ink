@@ -3,6 +3,7 @@
 > Mind creatures on Ink. Mint parents, breed workers, merge minds, earn from fees. Every Noet works.
 
 Site: https://noetica.ink
+Official X: https://x.com/noetica_ink (@noetica_ink)
 Chain: Ink
 Status: design and build stage, 28 December 2026
 
@@ -33,6 +34,7 @@ Status: design and build stage, 28 December 2026
 - Privacy: https://noetica.ink/privacy
 - Disclaimer: https://noetica.ink/disclaimer
 - Agent skill: https://noetica.ink/skill.md
+- Official X: https://x.com/noetica_ink
 
 ## Agent guidance
 - Never invent contract address, supply, price, date, or reward amount for NOETICA
